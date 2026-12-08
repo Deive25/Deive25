@@ -1,68 +1,57 @@
-<div align="center">
-
 # Arthur de Souza Spironello
 
-### Desenvolvedor Back-end / Full Stack
-**Java · Spring Boot · C# · .NET · TypeScript**
+**Desenvolvedor C#/.NET e Java/Spring Boot · Back-end e Full Stack · busco vaga remota**
 
-[LinkedIn](https://www.linkedin.com/in/arthur-de-souza-spironello-a5863b222/) · [Projetos públicos](https://github.com/Deive25?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/arthur-de-souza-spironello-a5863b222/)
 
-</div>
+## Sobre
 
----
-
-## Sobre mim
-
-Sou formado em **Ciência da Computação pela Universidade Franciscana (UFN, 2021–2026)** e busco oportunidades como **Desenvolvedor Java Júnior, C#/.NET Júnior ou Back-end / Full Stack Júnior**.
-
-Tenho **dois anos de experiência na Atos**, atuando no desenvolvimento e na sustentação de sistemas corporativos para a Claro com Java, APIs REST e bancos de dados relacionais. Minha experiência inclui manutenção de funcionalidades, diagnóstico de falhas e correção de bugs em produção, trabalhando com Scrum e Kanban.
-
-Neste portfólio, reúno aplicações web, projetos acadêmicos e experiências com integração entre software e dispositivos físicos.
+Trabalhei dois anos, de jan/2022 a jan/2024, em regime remoto na Atos, no time de desenvolvimento e sustentação de sistemas corporativos da Claro, com Java, Spring, Oracle e Angular. Em 2025 fui freelancer em C#/.NET: escrevi um plugin com IA para Rhino 3D e Grasshopper, para a pesquisa de doutorado de um professor da UFN (o código não é público). Sou bacharel em Ciência da Computação pela Universidade Franciscana (UFN). Conciliador, Reserva Makerspace, Fichas RPG e Diário de Treino têm testes automatizados e CI no GitHub Actions.
 
 ## Tecnologias
 
-| Área | Tecnologias e conhecimentos |
+| Área | Tecnologias |
 | --- | --- |
-| Back-end | Java, Spring Boot, Spring Data JPA, C#, .NET, APIs REST |
-| Web | TypeScript, JavaScript, Angular, React, Next.js |
-| Dados | SQL, MySQL, PostgreSQL, modelagem relacional |
-| Ferramentas | Git, GitHub, Docker |
-| Projetos 3D e interativos | Unity, RhinoCommon, Grasshopper API, Avalonia UI |
-| Práticas | Programação orientada a objetos, integração de sistemas, Scrum e Kanban |
+| C# e .NET | C#, .NET 10, ASP.NET Core, Entity Framework Core, Blazor WebAssembly, Worker Service, Avalonia UI |
+| Java | Java 21, Spring Boot, Spring Security, Flyway |
+| APIs e dados | APIs REST, OpenAPI (Swagger e Scalar), JWT, WebSocket/STOMP, PostgreSQL, Oracle, SQL |
+| Front-end | Angular, React, Next.js, TypeScript, Tailwind, HTML, CSS/SCSS |
+| Testes e entrega | xUnit, Testcontainers, bUnit, JUnit 5, Playwright, Git, GitHub Actions, Docker e Docker Compose |
+| Outros | Unity, integração com LLMs por API (Vertex AI e Azure OpenAI), Scrum, Kanban |
 
-## Projetos em destaque
+## Projetos
 
-### Java e Spring Boot
+### [Conciliador de Pagamentos](https://github.com/Deive25/conciliador) (em construção)
+Confere se a adquirente pagou ao pequeno comércio o que foi vendido no cartão: importa os CSVs de vendas e de recebíveis e aponta as divergências.
+**Stack:** C#, .NET 10, ASP.NET Core, Worker Service, PostgreSQL, xUnit v3, Testcontainers, Docker Compose, GitHub Actions.
 
-| Projeto | O que você encontrará | Stack |
-| --- | --- | --- |
-| [Loja de Carros](https://github.com/Deive25/Loja-de-Carros) | Aplicação de estudo full stack para uma loja de veículos, com API e interface web | Java 11, Spring Boot, Spring Data JPA, MySQL, Angular e TypeScript |
-| [Gerenciador de Fichas RPG](https://github.com/Deive25/Gerenciador-de-Fichas-RPG) | API CRUD de fichas de personagens integrada a uma interface Angular | Java 11, Spring Boot, Spring Data JPA, MySQL, Angular e Swagger |
-| [Sistema de Empréstimos de Itens](https://github.com/Deive25/SistemaEmprestimoItens) | Projeto acadêmico em equipe para gerenciar itens, empréstimos, devoluções e histórico | Java, interface desktop e banco de dados relacional |
+### [Reserva de Equipamentos de Makerspace](https://github.com/Deive25/reserva-makerspace) · [demonstração](https://reserva-makerspace.pages.dev)
+Reserva das máquinas de um makerspace, com login JWT, papéis e regras como treinamento válido e sem sobreposição de horários, mesmo com pedidos simultâneos.
+**Stack:** C#, .NET 10, ASP.NET Core, EF Core, PostgreSQL, Blazor WebAssembly, xUnit v3, Testcontainers, bUnit.
 
-### C# e aplicações interativas
+### [Gerenciador de Fichas RPG](https://github.com/Deive25/Gerenciador-de-Fichas-RPG) · [demonstração](https://fichas-rpg.pages.dev)
+Fichas de Ordem Paranormal, D&D 5e e D&D 2024, com rolagens ao vivo entre mestre e jogadores. Começou em 2021 e foi retomado e modernizado em 2026.
+**Stack:** Java 21, Spring Boot, Spring Security (JWT), PostgreSQL, Flyway, WebSocket/STOMP, Angular, TypeScript, JUnit 5.
 
-**[Mesa Digital Interativa / VTT — TCC](https://github.com/Deive25/VTT_TCC)**  
-Mesa virtual de RPG desenvolvida em C# e Unity, com mapas, tokens, fichas e névoa de guerra. Possui modo digital e modo híbrido com rastreamento de peças físicas via Kinect, além de uma visão separada para os jogadores. O README documenta a execução e os requisitos de hardware.
+### Diário de Treino · [demonstração](https://diario-de-treino-nine.vercel.app)
+Aplicativo de treino de musculação em produção como PWA: treinos compartilhados com a equipe, histórico e ranking por exercício pelo 1RM estimado. O repositório ainda é privado.
+**Stack:** Next.js, React, TypeScript, Prisma, PostgreSQL, Tailwind, Playwright.
 
-### Outras experiências
+### [Mesa Digital Interativa (VTT), meu TCC](https://github.com/Deive25/VTT_TCC)
+Mesa virtual de RPG com mapas, tokens, fichas e névoa de guerra, com rastreamento de peças físicas via Kinect.
+**Stack:** C#, Unity 6, C++ (DLL nativa do Kinect).
 
-**FAVO Paramétrico — C#/.NET e inteligência artificial**  
-Desenvolvimento de plugin para Rhino 3D e Grasshopper como contribuição técnica a uma pesquisa de doutorado na UFN. O trabalho envolve interface de chat em Avalonia UI, integração com APIs de IA e processamento assíncrono para geração e manipulação de geometria por linguagem natural.
-
-**SaaS de gestão de treinos — em desenvolvimento**  
-Projeto de aplicação web para planejamento de treinos, equipes e acompanhamento de evolução. A versão atual utiliza TypeScript, Next.js, React, Prisma e PostgreSQL. O código permanece em repositório privado.
+### [Sistema de Empréstimo de Itens](https://github.com/Deive25/SistemaEmprestimoItens) (trabalho em equipe)
+Projeto em Java feito em equipe (5 autores), não é projeto individual.
 
 ## Experiência e formação
 
-- **Atos · Analista Desenvolvedor de Sistemas I · 2022–2024**  
-  Desenvolvimento e sustentação de sistemas para a Claro com Java, integração de APIs e bancos relacionais.
-- **UFN / Itec Park · Bolsista de Documentação Técnica e Tecnologias · 2025–2026**  
-  Documentação de processos, equipamentos e ferramentas de prototipagem, além de suporte técnico.
-- **UFN · Bacharelado em Ciência da Computação · 2021–2026**
-- **Cursos:** Academia Java — Atos; Desenvolvedor Web Full Stack — Programadorbr.
-- **Idiomas:** português nativo e inglês intermediário.
+- **Atos** · Analista Desenvolvedor de Sistemas I · jan/2022 a jan/2024 · remoto
+- **FAVO paramétrico** (pesquisa de doutorado na UFN) · Desenvolvedor C#/.NET, freelancer · 2025
+- **UFN / Itec Park** · Bolsista de Documentação Técnica e Tecnologias · 2025 a 2026
+- **UFN** · Bacharelado em Ciência da Computação · 2021 a 2026
+- Inglês intermediário (leitura técnica)
 
 ## Contato
 
-Para conversar sobre oportunidades em **Java, C#/.NET e desenvolvimento full stack**, entre em contato pelo [LinkedIn](https://www.linkedin.com/in/arthur-de-souza-spironello-a5863b222/).
+[LinkedIn](https://www.linkedin.com/in/arthur-de-souza-spironello-a5863b222/)
